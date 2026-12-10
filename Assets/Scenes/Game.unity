@@ -2241,7 +2241,7 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.25}
+  m_Offset: {x: 0, y: -0.07}
   m_Size: {x: 0.25, y: 0.5}
   m_Direction: 0
 --- !u!1 &1152419269
@@ -3354,7 +3354,6 @@ GameObject:
   - component: {fileID: 1893121139}
   - component: {fileID: 1893121138}
   - component: {fileID: 1893121137}
-  - component: {fileID: 1893121136}
   - component: {fileID: 1893121134}
   - component: {fileID: 1893121141}
   - component: {fileID: 1893121142}
@@ -3393,23 +3392,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &1893121136
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1893121133}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 99c9813c59eb47946b3fb97e31f9f26d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Shooter
-  fireButton: 24
-  fireDirection: {x: -15, y: 0}
-  coolDown: 0.5
-  prefab: {fileID: 1124808805158173705, guid: f8df825fd5bf5dc4a9f40bb6a9f28003, type: 3}
-  spawnLocation: {fileID: 0}
 --- !u!114 &1893121137
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3571,7 +3553,7 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.07582879, y: 0.3088966}
+  m_Offset: {x: -0.07582879, y: 0}
   m_Size: {x: 0.43951464, y: 0.58869064}
   m_Direction: 0
 --- !u!114 &1893121143
@@ -3586,7 +3568,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75861a36702af5f46b840404ed7373d1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DirectionalShooter
-  fireButton: 0
+  fireButton: 24
   bulletSpeed: 20
   coolDown: 0.5
   prefab: {fileID: 1124808805158173705, guid: f8df825fd5bf5dc4a9f40bb6a9f28003, type: 3}
